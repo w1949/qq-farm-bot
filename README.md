@@ -34,8 +34,24 @@ Windows x64 单文件 exe，内置抓包填 Code、账号定时启停和自动�
 
 完整源码在本仓库 [`src/`](src/) 目录，含前端 `web/`、后端 `core/`、共享 `packages/`，以及本项目的自有功能改动（抓包填 Code、掉线补 Code、定时启停、自动更新）。
 
-- 构建步骤见 [`BUILD.md`](BUILD.md)；不想构建就直接用上面的 Release exe。
-- 运行期数据（账号、日志）和构建产物（`core/dist`、`web/dist`）不入库，首次启动自动生成。
+### 从源码构建
+
+需要 Node.js 18+ 与 pnpm 8+：
+
+```bash
+cd src
+pnpm install --no-frozen-lockfile
+pnpm -C packages/session-contract build
+pnpm -C web build
+pnpm -C core build:win      # 产物：core/dist/bin/qq-farm-bot.exe
+```
+
+`web build` 会把游戏配置与阶段贴图同步到 `web/dist/game-config/`；`build:win` 生成单文件 exe（控制台子系统，带终端窗口）。不想构建就直接用上面的 Release exe。
+
+### 源码目录约定
+
+- 运行期数据在 `src/core/data/`（账号、日志、抓包缓存），不入库，首次启动自动生成。
+- 构建产物 `core/dist`、`web/dist`、依赖 `node_modules` 均不入库。
 
 ## 常见问题
 
