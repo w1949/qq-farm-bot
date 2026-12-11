@@ -66,6 +66,7 @@ pnpm -C core build:win      # 产物：core/dist/bin/qq-farm-bot.exe
 
 | 版本 | 更新时间 | 大小 | MD5 | 主要变化 |
 | --- | --- | --- | --- | --- |
+| [202612120635](https://github.com/w1949/qq-farm-bot/releases/tag/v202612120635) | 2026-12-12 | 226,750,000 字节 | `b09728816f2d058de1a15f30fe039af1` | 背景：应用宝的授权回调 `pcyyb_oauth` 对任何 code 都返回 403 / -107，这条路已经走不通；同一宿主的换取票据接口仍可用，所以改成多渠道兜底。此前扫码报 `WeChat OAuth callback did not provide openid` 也属于这条旧链路的失败表现。 |
 | [202612112234](https://github.com/w1949/qq-farm-bot/releases/tag/v202612112234) | 2026-12-11 | 226,706,921 字节 | `68c558333debe91ab1ccfebcc7fe7b63` | 川蜀纪行活动页补齐素材与三个标签页（地图、回忆、行程），地图与城市详情有了本地资源，不再依赖在线加载。 |
 | [202612102233](https://github.com/w1949/qq-farm-bot/releases/tag/v202612102233) | 2026-12-10 | 194,234,045 字节 | `9d26993a441600c56bed986093ffe329` | 节令缺失名称时显示「季度 1 / 季度 2」这类占位，不再出现空白标题。 |
 | [202612091437](https://github.com/w1949/qq-farm-bot/releases/tag/v202612091437) | 2026-12-09 | 194,209,879 字节 | `d6eff96c29feee48e9401f676f093744` | 顺带修好自动刷新 Code 开关的持久化，重启后保持原设置。 |
@@ -75,4 +76,3 @@ pnpm -C core build:win      # 产物：core/dist/bin/qq-farm-bot.exe
 | [202612042231](https://github.com/w1949/qq-farm-bot/releases/tag/v202612042231) | 2026-12-04 | 165,997,775 字节 | `de6aaa7b7a383d51c56790601d7fd70c` | 自有功能全部保留：内置抓包自动填 Code、掉线清旧 Code 并写回新 Code、账号定时启停、NapCat 免扫码补 Code、自动更新。 |
 | [202612031436](https://github.com/w1949/qq-farm-bot/releases/tag/v202612031436) | 2026-12-03 | 161,985,621 字节 | `b8fe50c8e2d7aaad9640b93dbaf7f7fd` | 面板顶部显示的版本号与本次发布日期统一，不再出现「面板版本与下载版本对不上」。 |
 | [202612021439](https://github.com/w1949/qq-farm-bot/releases/tag/v202612021439) | 2026-12-02 | 159,319,129 字节 | `9ba7705c994873d025c1270539d610e0` | 设置页新增「游戏资源同步」面板，可从官方源拉取最新植物/物品/图鉴/图标配置并热重载；自动更新安装报错（apply-update.vbs 80070002）修复延续，替换失败会在面板提示并重启旧版本。 |
-| [202612012327](https://github.com/w1949/qq-farm-bot/releases/tag/v202612012327) | 2026-12-01 | 159,020,562 字节 | `e08ce05a45efe7ec283d3d5f130462ad` | 公告内容恢复原有读取方式：随更新清单一起下发，不再额外内置副本、也不再写本地缓存文件。 |
