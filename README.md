@@ -66,7 +66,7 @@ pnpm -C core build:win      # 产物：core/dist/bin/qq-farm-bot.exe
 
 | 版本 | 更新时间 | 大小 | MD5 | 主要变化 |
 | --- | --- | --- | --- | --- |
-| [202612121945](https://github.com/w1949/qq-farm-bot/releases/tag/v202612121945) | 2026-12-12 | 226,656,483 字节 | `e3b12184af5d214c214c7d6952f88ae6` | 本版把 HTTP 层的状态也带进提示：现在会显示 `http=状态码 path=请求路径 ctype=内容类型 len=响应字节数`，例如 `…（code=none msg=- keys=none userInfo=no http=403 path=/pc_yyb/pcyyb_oauth ctype=text/html len=1204）`。 |
+| [202612122232](https://github.com/w1949/qq-farm-bot/releases/tag/v202612122232) | 2026-12-12 | 226,671,923 字节 | `b5305cad74db55eed5845430734252b5` | 出发、结算、邀请的判据改用时间与回读核实，修正行程序号误判；撞到 1049003 时自动补领游历结算后重发，不再卡在「出发失败」。 |
 | [202612112234](https://github.com/w1949/qq-farm-bot/releases/tag/v202612112234) | 2026-12-11 | 226,706,921 字节 | `68c558333debe91ab1ccfebcc7fe7b63` | 川蜀纪行活动页补齐素材与三个标签页（地图、回忆、行程），地图与城市详情有了本地资源，不再依赖在线加载。 |
 | [202612111440](https://github.com/w1949/qq-farm-bot/releases/tag/v202612111440) | 2026-12-11 | 194,562,493 字节 | `10799c5977b6224b174faa8455c139ce` | 活动中心新增「川蜀纪行 · 宠物旅行」玩法页面，可查看旅行状态、地图、攻略与通行证，支持出发放置道具、邀请好友同游、领取初始道具。 |
 | [202612102233](https://github.com/w1949/qq-farm-bot/releases/tag/v202612102233) | 2026-12-10 | 194,234,045 字节 | `9d26993a441600c56bed986093ffe329` | 节令缺失名称时显示「季度 1 / 季度 2」这类占位，不再出现空白标题。 |
