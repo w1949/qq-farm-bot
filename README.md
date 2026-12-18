@@ -66,6 +66,7 @@ pnpm -C core build:win      # 产物：core/dist/bin/qq-farm-bot.exe
 
 | 版本 | 更新时间 | 大小 | MD5 | 主要变化 |
 | --- | --- | --- | --- | --- |
+| [202612190632](https://github.com/w1949/qq-farm-bot/releases/tag/v202612190632) | 2026-12-19 | 232,866,826 字节 | `2dc65c81c3588e4db3ab1c2cb5e66899` | 修复稀有商店广告刷新后购买参数报错：`source` 跟随货架 `status`。 |
 | [202612182234](https://github.com/w1949/qq-farm-bot/releases/tag/v202612182234) | 2026-12-18 | 232,863,041 字节 | `b0d24ceae1a4b9c20c80426bda7c41cf` | 完善牧场培育所、装扮与闪耀图鉴，修复文创藏品激活状态。 |
 | [202612172245](https://github.com/w1949/qq-farm-bot/releases/tag/v202612172245) | 2026-12-17 | 225,697,713 字节 | `f760620a466de5ab07d1c5d44cc8a1d4` | 修复 iOS 16 上图鉴卡片高度被异常拉高的问题。 |
 | [202612152237](https://github.com/w1949/qq-farm-bot/releases/tag/v202612152237) | 2026-12-15 | 226,861,767 字节 | `e595ff315ccfcd0e0041ad240c904ec7` | 微信扫码登录重做：应用宝 / 腾讯手游助手统一渠道抽象，接入雷电模拟器；补齐设备身份 Cookie 与 guid 注册链路，修复回调 403 / -107 |
@@ -75,4 +76,3 @@ pnpm -C core build:win      # 产物：core/dist/bin/qq-farm-bot.exe
 | [202612112234](https://github.com/w1949/qq-farm-bot/releases/tag/v202612112234) | 2026-12-11 | 226,706,921 字节 | `68c558333debe91ab1ccfebcc7fe7b63` | 川蜀纪行活动页补齐素材与三个标签页（地图、回忆、行程），地图与城市详情有了本地资源，不再依赖在线加载。 |
 | [202612111440](https://github.com/w1949/qq-farm-bot/releases/tag/v202612111440) | 2026-12-11 | 194,562,493 字节 | `10799c5977b6224b174faa8455c139ce` | 活动中心新增「川蜀纪行 · 宠物旅行」玩法页面，可查看旅行状态、地图、攻略与通行证，支持出发放置道具、邀请好友同游、领取初始道具。 |
 | [202612102233](https://github.com/w1949/qq-farm-bot/releases/tag/v202612102233) | 2026-12-10 | 194,234,045 字节 | `9d26993a441600c56bed986093ffe329` | 节令缺失名称时显示「季度 1 / 季度 2」这类占位，不再出现空白标题。 |
-| [202612091437](https://github.com/w1949/qq-farm-bot/releases/tag/v202612091437) | 2026-12-09 | 194,209,879 字节 | `d6eff96c29feee48e9401f676f093744` | 顺带修好自动刷新 Code 开关的持久化，重启后保持原设置。 |
