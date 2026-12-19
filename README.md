@@ -66,7 +66,7 @@ pnpm -C core build:win      # 产物：core/dist/bin/qq-farm-bot.exe
 
 | 版本 | 更新时间 | 大小 | MD5 | 主要变化 |
 | --- | --- | --- | --- | --- |
-| [202612191431](https://github.com/w1949/qq-farm-bot/releases/tag/v202612191431) | 2026-12-19 | 232,890,406 字节 | `7144c984a1b0cd2ec9041ae5527967d2` | 完善装扮光环说明：面板内补充光环效果说明文案。 |
+| [202612191632](https://github.com/w1949/qq-farm-bot/releases/tag/v202612191632) | 2026-12-19 | 232,894,769 字节 | `8a1e921a31c659f0057b167c6c1142b1` | 修正牧场培育所的优先消耗文案。 |
 | [202612182234](https://github.com/w1949/qq-farm-bot/releases/tag/v202612182234) | 2026-12-18 | 232,863,041 字节 | `b0d24ceae1a4b9c20c80426bda7c41cf` | 完善牧场培育所、装扮与闪耀图鉴，修复文创藏品激活状态。 |
 | [202612172245](https://github.com/w1949/qq-farm-bot/releases/tag/v202612172245) | 2026-12-17 | 225,697,713 字节 | `f760620a466de5ab07d1c5d44cc8a1d4` | 修复 iOS 16 上图鉴卡片高度被异常拉高的问题。 |
 | [202612152237](https://github.com/w1949/qq-farm-bot/releases/tag/v202612152237) | 2026-12-15 | 226,861,767 字节 | `e595ff315ccfcd0e0041ad240c904ec7` | 微信扫码登录重做：应用宝 / 腾讯手游助手统一渠道抽象，接入雷电模拟器；补齐设备身份 Cookie 与 guid 注册链路，修复回调 403 / -107 |
