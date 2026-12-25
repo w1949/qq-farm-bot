@@ -66,7 +66,7 @@ pnpm -C core build:win      # 产物：core/dist/bin/qq-farm-bot.exe
 
 | 版本 | 更新时间 | 大小 | MD5 | 主要变化 |
 | --- | --- | --- | --- | --- |
-| [202612251923](https://github.com/w1949/qq-farm-bot/releases/tag/v202612251923) | 2026-12-25 | 235,952,980 字节 | `3b2fc153574abab1f7fab1b3e0a16d25` | 开箱检查加了冷却，避免同一轮反复检查礼包导致空转刷背包。 |
+| [202612252159](https://github.com/w1949/qq-farm-bot/releases/tag/v202612252159) | 2026-12-25 | 236,014,625 字节 | `9edef7f341f4654735f19b09565b0254` | 修复「有福同享」分享链路：分享码生成与领取校验走新的协议字段，领取后能正确写入领取记录，不再出现分享后对方领不到的问题。 |
 | [202612240953](https://github.com/w1949/qq-farm-bot/releases/tag/v202612240953) | 2026-12-24 | 233,245,734 字节 | `919ff2df2ae2aedc1dea821c510236f6` | 联动安全边界：会话代号（sessionEpoch）隔离上代消息，账号重启后旧消息立即作废；protectedGids 阻止小号反偷大号；成熟期硬前置判据，避免误点未成熟地块。 |
 | [202612232137](https://github.com/w1949/qq-farm-bot/releases/tag/v202612232137) | 2026-12-23 | 233,174,251 字节 | `eb5cd1c2f3bd4bb4f37abeb2ed35bf1b` | 窄屏（手机/小窗口）下装扮页排版调整，光环行不再挤压重叠。 |
 | [202612210933](https://github.com/w1949/qq-farm-bot/releases/tag/v202612210933) | 2026-12-21 | 232,925,666 字节 | `87d287acc63b524b8ad6a60ae1d81809` | 同步调整牧场背包面板与协议校验，补齐相关用例。 |
