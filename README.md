@@ -66,6 +66,7 @@ pnpm -C core build:win      # 产物：core/dist/bin/qq-farm-bot.exe
 
 | 版本 | 更新时间 | 大小 | MD5 | 主要变化 |
 | --- | --- | --- | --- | --- |
+| [202612251232](https://github.com/w1949/qq-farm-bot/releases/tag/v202612251232) | 2026-12-25 | 235,918,172 字节 | `827086cc754ba0c9ffbcfba00dd0041e` | 雪乡围炉支持好友分享码领取，领取记录与藏品状态本地缓存，重开面板不再重复请求。 |
 | [202612240953](https://github.com/w1949/qq-farm-bot/releases/tag/v202612240953) | 2026-12-24 | 233,245,734 字节 | `919ff2df2ae2aedc1dea821c510236f6` | 联动安全边界：会话代号（sessionEpoch）隔离上代消息，账号重启后旧消息立即作废；protectedGids 阻止小号反偷大号；成熟期硬前置判据，避免误点未成熟地块。 |
 | [202612232137](https://github.com/w1949/qq-farm-bot/releases/tag/v202612232137) | 2026-12-23 | 233,174,251 字节 | `eb5cd1c2f3bd4bb4f37abeb2ed35bf1b` | 窄屏（手机/小窗口）下装扮页排版调整，光环行不再挤压重叠。 |
 | [202612210933](https://github.com/w1949/qq-farm-bot/releases/tag/v202612210933) | 2026-12-21 | 232,925,666 字节 | `87d287acc63b524b8ad6a60ae1d81809` | 同步调整牧场背包面板与协议校验，补齐相关用例。 |
@@ -75,4 +76,3 @@ pnpm -C core build:win      # 产物：core/dist/bin/qq-farm-bot.exe
 | [202612172245](https://github.com/w1949/qq-farm-bot/releases/tag/v202612172245) | 2026-12-17 | 225,697,713 字节 | `f760620a466de5ab07d1c5d44cc8a1d4` | 修复 iOS 16 上图鉴卡片高度被异常拉高的问题。 |
 | [202612152237](https://github.com/w1949/qq-farm-bot/releases/tag/v202612152237) | 2026-12-15 | 226,861,767 字节 | `e595ff315ccfcd0e0041ad240c904ec7` | 微信扫码登录重做：应用宝 / 腾讯手游助手统一渠道抽象，接入雷电模拟器；补齐设备身份 Cookie 与 guid 注册链路，修复回调 403 / -107 |
 | [202612142233](https://github.com/w1949/qq-farm-bot/releases/tag/v202612142233) | 2026-12-14 | 226,839,546 字节 | `f070684e9942edb21832ba04bbf8b98e` | 宠物旅行自动化请求改为更贴近真实操作的节奏与参数，降低被判定异常的概率 |
-| [202612132235](https://github.com/w1949/qq-farm-bot/releases/tag/v202612132235) | 2026-12-13 | 226,744,393 字节 | `b58a84243011c603f328999ee457ca9e` | 宠物旅行页面交互优化，旅行面板与自动化设置表单的联动调整 |
