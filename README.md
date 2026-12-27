@@ -66,6 +66,7 @@ pnpm -C core build:win      # 产物：core/dist/bin/qq-farm-bot.exe
 
 | 版本 | 更新时间 | 大小 | MD5 | 主要变化 |
 | --- | --- | --- | --- | --- |
+| [202612272137](https://github.com/w1949/qq-farm-bot/releases/tag/v202612272137) | 2026-12-27 | 236,026,280 字节 | `ce0ee2242c873ad6af72e76e4b4641d0` | 修复受邀方行囊：接受同游时受邀方不再带上自己的行囊数据，避免服务端按错误行囊结算。 |
 | [202612260634](https://github.com/w1949/qq-farm-bot/releases/tag/v202612260634) | 2026-12-26 | 236,016,352 字节 | `23c8ef20db8f77d53e8e482d78423774` | 补充藏品配置合并逻辑的单元测试（新增用例），覆盖「旧配置 + 新配置」叠加场景。 |
 | [202612252159](https://github.com/w1949/qq-farm-bot/releases/tag/v202612252159) | 2026-12-25 | 236,014,625 字节 | `9edef7f341f4654735f19b09565b0254` | 修复「有福同享」分享链路：分享码生成与领取校验走新的协议字段，领取后能正确写入领取记录，不再出现分享后对方领不到的问题。 |
 | [202612240953](https://github.com/w1949/qq-farm-bot/releases/tag/v202612240953) | 2026-12-24 | 233,245,734 字节 | `919ff2df2ae2aedc1dea821c510236f6` | 联动安全边界：会话代号（sessionEpoch）隔离上代消息，账号重启后旧消息立即作废；protectedGids 阻止小号反偷大号；成熟期硬前置判据，避免误点未成熟地块。 |
@@ -75,4 +76,3 @@ pnpm -C core build:win      # 产物：core/dist/bin/qq-farm-bot.exe
 | [202612192231](https://github.com/w1949/qq-farm-bot/releases/tag/v202612192231) | 2026-12-19 | 232,898,064 字节 | `01e182a3cad204a4ad37094708084689` | 旅行自动邀请单个好友失败不再中断其余目标，继续完成剩余邀请。 |
 | [202612182234](https://github.com/w1949/qq-farm-bot/releases/tag/v202612182234) | 2026-12-18 | 232,863,041 字节 | `b0d24ceae1a4b9c20c80426bda7c41cf` | 完善牧场培育所、装扮与闪耀图鉴，修复文创藏品激活状态。 |
 | [202612172245](https://github.com/w1949/qq-farm-bot/releases/tag/v202612172245) | 2026-12-17 | 225,697,713 字节 | `f760620a466de5ab07d1c5d44cc8a1d4` | 修复 iOS 16 上图鉴卡片高度被异常拉高的问题。 |
-| [202612152237](https://github.com/w1949/qq-farm-bot/releases/tag/v202612152237) | 2026-12-15 | 226,861,767 字节 | `e595ff315ccfcd0e0041ad240c904ec7` | 微信扫码登录重做：应用宝 / 腾讯手游助手统一渠道抽象，接入雷电模拟器；补齐设备身份 Cookie 与 guid 注册链路，修复回调 403 / -107 |
